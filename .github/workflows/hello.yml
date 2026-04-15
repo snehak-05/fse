@@ -12,4 +12,10 @@ jobs:
       
       - name: Print name
         run: echo "My name is Sneha" 
+  say-bye:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print message
+        run: echo "Goodbye from second job"
       
